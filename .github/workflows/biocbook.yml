@@ -5,6 +5,7 @@ on:
     branches:
       - devel
       - RELEASE_**
+  workflow_dispatch:
 
 # A newer push to the same pull request or branch cancels the older run.
 concurrency:
