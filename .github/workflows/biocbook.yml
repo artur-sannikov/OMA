@@ -6,6 +6,10 @@ on:
       - devel
       - RELEASE_**
   workflow_dispatch:
+    inputs:
+      bioc_version:
+        default: "devel"
+        type: string
 
 # A newer push to the same pull request or branch cancels the older run.
 concurrency:
@@ -92,7 +96,7 @@ jobs:
           cache-to: type=local,dest=/tmp/.buildx-cache
           tags: ${{ steps.meta.outputs.tags }}
           build-args: |
-            BIOC_VERSION=${{ github.ref_name }}
+            BIOC_VERSION=${{ inputs.bioc_version || github.ref_name }}
 
       - name: 📚 Run container and copy artifacts
         env:
