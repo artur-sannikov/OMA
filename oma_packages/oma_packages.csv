@@ -1,7 +1,6 @@
 ape
 BiocBook
 BiocManager
-BiocParallel
 BiocStyle
 bluster
 ComplexHeatmap
@@ -13,16 +12,15 @@ DT
 factoextra
 ggdag
 ggExtra
-ggh4x
 ggplot2
 ggpubr
 ggtree
 glue
 gt
-IntegratedLearner
 knitr
 LimROTS
 lme4
+lmerTest
 Maaslin2
 maaslin3
 mediation
@@ -30,6 +28,7 @@ mia
 miaTime
 miaViz
 microbiomeDataSets
+mikropml
 MiRKAT
 MOFA2
 NbClust
@@ -38,6 +37,7 @@ patchwork
 philr
 phyloseq
 qgraph
+rebook
 rstatix
 scales
 scater
@@ -45,9 +45,7 @@ sechm
 sessioninfo
 shadowtext
 stats
-SuperLearner
 tidySingleCellExperiment
 tidySummarizedExperiment
 tidyverse
-tinytable
 vegan
